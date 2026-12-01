@@ -2,23 +2,7 @@
 
 Responsive animal-rescue website prototype for desktop, tablet, and phone.
 
-## Preview locally
 
-From this folder, run:
-
-```powershell
-python -m http.server 4173
-```
-
-Then open `http://localhost:4173`.
-
-## Import into Figma
-
-Use the html.to.design browser extension to capture the rendered page, or drag
-`figma-reference.svg`, `figma-tablet.svg`, or `figma-phone.svg` into Figma for
-static visual references at each breakpoint. These SVGs contain embedded
-screenshots; use the browser extension to import editable page layers.
-Recreate prototype connections in Figma after importing.
 
 ## Image credit
 
