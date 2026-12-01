@@ -548,13 +548,204 @@
         flex-direction: column;
       }
     }
+
+    @page {
+      size: letter portrait;
+      margin: 0.38in;
+    }
+
+    @media print {
+      html,
+      body {
+        background: var(--white);
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      header {
+        position: static;
+      }
+
+      .container {
+        width: 100%;
+        max-width: none;
+      }
+
+      .nav {
+        min-height: 58px;
+      }
+
+      .nav-links {
+        display: flex;
+        position: static;
+        align-items: center;
+        flex-direction: row;
+        padding: 0;
+        background: transparent;
+        box-shadow: none;
+      }
+
+      .brand {
+        width: 135px;
+      }
+
+      .nav-links {
+        gap: 18px;
+      }
+
+      .nav-links a {
+        font-size: 0.76rem;
+      }
+
+      .nav-links .button {
+        min-height: 34px;
+        padding: 7px 12px;
+      }
+
+      .menu-toggle,
+      .back-to-top,
+      .modal {
+        display: none !important;
+      }
+
+      .hero {
+        min-height: 280px;
+        background:
+          linear-gradient(90deg, rgba(23, 25, 31, 0.96) 0%, rgba(23, 25, 31, 0.82) 48%, rgba(23, 25, 31, 0.16) 100%),
+          url("images/hero-dog.jpg") center 42% / cover;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .hero-content {
+        padding-block: 34px;
+      }
+
+      .hero h1 {
+        font-size: 3.2rem;
+      }
+
+      .hero p {
+        margin: 12px 0 16px;
+        font-size: 0.9rem;
+      }
+
+      .button {
+        min-height: 36px;
+        padding: 8px 18px;
+        font-size: 0.78rem;
+      }
+
+      .section {
+        padding-block: 24px;
+      }
+
+      .section-heading {
+        align-items: end;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-bottom: 14px;
+      }
+
+      .section-heading h2 {
+        font-size: 2rem;
+      }
+
+      .pets-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .pet-card {
+        border-radius: 8px;
+        box-shadow: none;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .pet-image {
+        height: 132px;
+      }
+
+      .pet-info {
+        padding: 12px;
+      }
+
+      .pet-info h3 {
+        font-size: 1.35rem;
+      }
+
+      .pet-meta {
+        font-size: 0.65rem;
+      }
+
+      .pet-info p {
+        min-height: 0;
+        margin: 8px 0 10px;
+        font-size: 0.72rem;
+        line-height: 1.35;
+      }
+
+      .text-link {
+        font-size: 0.72rem;
+      }
+
+      #adopt {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .about {
+        break-before: page;
+        page-break-before: always;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+      }
+
+      .about-image {
+        order: 0;
+        min-height: 240px;
+      }
+
+      .about-copy h2 {
+        font-size: 2.1rem;
+      }
+
+      .about-copy p {
+        margin: 12px 0 16px;
+        font-size: 0.84rem;
+      }
+
+      .cta-inner {
+        min-height: 128px;
+        align-items: center;
+        flex-direction: row;
+      }
+
+      .cta-inner h2 {
+        font-size: 2.1rem;
+      }
+
+      footer {
+        margin-top: 0;
+        padding: 18px 0;
+      }
+
+      .footer-inner {
+        align-items: center;
+        flex-direction: row;
+      }
+    }
   </style>
 </head>
 <body>
   <header>
     <nav class="nav container" aria-label="Main navigation">
       <a class="brand" href="#top" aria-label="Pawsitive Futures home">
-        <img src="logo-pawsitive-futures.svg" alt="Pawsitive Futures">
+        <img src="New folder/logo-pawsitive-futures.svg" alt="Pawsitive Futures">
       </a>
       <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
         <span></span>
